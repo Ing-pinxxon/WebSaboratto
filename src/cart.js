@@ -253,7 +253,7 @@ export function enviarPedidoWhatsApp() {
         if (n.includes('perro')) { emojiProducto = "🌭"; unidadesIcopor += item.cantidad; }
         else if (n.includes('salchipapa')) { emojiProducto = "🍟"; unidadesIcopor += item.cantidad; }
         else if (n.includes('sándwich')) { emojiProducto = "🥪"; }
-        else if (n.includes('coca') || n.includes('gaseosa') || n.includes('pepsi') || n.includes('manzana') || n.includes('colombiana')) { emojiProducto = "🥤"; }
+        else if (n.includes('coca') || n.includes('gaseosa') || n.includes('pepsi') || n.includes('manzana') || n.includes('colombiana') || n.includes('quatro') || n.includes('sprite') || n.includes('jugo') || n.startsWith('hit ')) { emojiProducto = "🥤"; }
 
         if (item.esCombo) {
             mensaje += `• ${item.cantidad} Combo ${item.nombre} 🍱 - $${(item.precio * item.cantidad).toLocaleString('es-CO')}%0A`;
