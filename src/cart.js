@@ -29,7 +29,7 @@ const INGREDIENTES_REMOVIBLES = {
     'Salchipapa Tradicional': ['Queso', 'Huevo de codorniz', 'Salsa cheddar'],
     'Salchipapa Ranchera': ['Queso', 'Huevo de codorniz', 'Salsa cheddar', 'Tocineta'],
     'Salchipapa Doble': ['Queso', 'Huevo de codorniz', 'Salsa cheddar', 'Tocineta'],
-    'Salchipapa Suprema': ['Cebolla caramelizada', 'Queso fundido', 'Huevo de codorniz', 'Salsa de la casa'],
+    'La suprema': ['Cebolla caramelizada', 'Queso fundido', 'Huevo de codorniz', 'Salsa de la casa'],
     'Sándwich con carne de hamburguesa': ['Queso', 'Cebolla Saboratto', 'Lechuga', 'Tomate', 'Papa ripio', 'Salsa de la casa']
 };
 
@@ -251,7 +251,7 @@ export function enviarPedidoWhatsApp() {
         let emojiProducto = "🍔";
         const n = item.nombre.toLowerCase();
         if (n.includes('perro')) { emojiProducto = "🌭"; unidadesIcopor += item.cantidad; }
-        else if (n.includes('salchipapa')) { emojiProducto = "🍟"; unidadesIcopor += item.cantidad; }
+        else if (n.includes('salchipapa') || n.includes('suprema')) { emojiProducto = "🍟"; unidadesIcopor += item.cantidad; }
         else if (n.includes('sándwich')) { emojiProducto = "🥪"; }
         else if (n.includes('coca') || n.includes('gaseosa') || n.includes('pepsi') || n.includes('manzana') || n.includes('colombiana') || n.includes('quatro') || n.includes('sprite') || n.includes('jugo') || n.startsWith('hit ')) { emojiProducto = "🥤"; }
 
